@@ -80,4 +80,4 @@ The implementation includes:
 
 The following figure shows the temperature distribution over the full domain, including the temperature contours, isotherms, and computational grid points.
 
-![Steady-State Temperature Distribution](results/SteadyStateTemperatureDistribution.png)
+![Steady-State Temperature Distribution](SteadyStateTemperatureDistribution.png)
