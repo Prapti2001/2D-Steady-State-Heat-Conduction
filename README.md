@@ -73,3 +73,11 @@ The implementation includes:
 - Python implementation of the numerical solution.
 - Temperature distribution and convergence visualizations.
 - Numerical analysis of the solution.
+
+## Results
+
+### Steady-State Temperature Distribution
+
+The following figure shows the temperature distribution over the full domain, including the temperature contours, isotherms, and computational grid points.
+
+![Steady-State Temperature Distribution](results/SteadyStateTemperatureDistribution.png)
